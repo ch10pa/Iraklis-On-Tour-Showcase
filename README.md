@@ -1,46 +1,53 @@
 # Iraklis On Tour
 
-Sometimes an away day means crossing Thessaloniki to play Aris. Sometimes it means following Iraklis to the other side of Europe. I wanted to see what all those trips looked like on one map.
+“That game against Panathinaikos in Athens… was it at Apostolos Nikolaidis or at OAKA?”
 
-**Iraklis On Tour** is an interactive globe of the club’s away matches in football, basketball and volleyball. It brings together results from 2000 onwards in Greek and English.
+I built **Iraklis On Tour** for questions like that. Pick a ground, an opponent or a season and you can trace Iraklis’ away games on a globe. The archive covers **football, basketball and volleyball** from 2000 onwards, in Greek and English.
 
 **[Explore the globe](https://iraklis-on-tour.web-afresh.workers.dev/?lang=en)** · [Ελληνικά](https://iraklis-on-tour.web-afresh.workers.dev/?lang=el) · [Match history](https://iraklis-on-tour.web-afresh.workers.dev/?lang=en&panel=history) · [Statistics](https://iraklis-on-tour.web-afresh.workers.dev/?lang=en&panel=statistics)
 
-[![The Iraklis On Tour globe centred on Greece, with numbered groups of venues across Europe and match statistics for all three sports](images/iraklis-on-tour.png)](https://iraklis-on-tour.web-afresh.workers.dev/?lang=en)
+[![The Iraklis On Tour globe centred on Greece, with numbered groups of venues across Europe and statistics for all three sports](images/iraklis-on-tour.png)](https://iraklis-on-tour.web-afresh.workers.dev/?lang=en&panel=statistics)
 
-## Start close to home
+## An away day in Athens
 
-Open [Kleanthis Vikelidis](https://iraklis-on-tour.web-afresh.workers.dev/?lang=en&venue=kleanthis-vikelidis) in Thessaloniki. Its **Venue Passport** shows the first and most recent visits in the archive, the results there and the straight-line distance from Thessaloniki. Scroll down to see the individual games.
+Both grounds turn up in the archive. Open [the football profile for Panathinaikos](https://iraklis-on-tour.web-afresh.workers.dev/?lang=en&opponent=football:panathinaikos) and expand **Other venues**. You’ll see where the teams met and how often. These figures cover only the away games in the archive.
 
-Now open [the football profile for Aris](https://iraklis-on-tour.web-afresh.workers.dev/?lang=en&opponent=football:aris). You’ll find more away games against Aris than you saw at that stadium. I wanted to be able to follow a rivalry across different grounds, or stay at one ground and see who else Iraklis played there.
+Pick [Apostolos Nikolaidis Stadium](https://iraklis-on-tour.web-afresh.workers.dev/?lang=en&venue=history-a69542d7ee45) to open its **Venue Passport**. It shows Iraklis’ first and most recent recorded visits, the results and the win rate. The ground is about **302 km** in a straight line from the map’s reference point in Thessaloniki. The trip by road is longer.
 
-On the globe, pick a numbered circle to zoom in on nearby venues. Get close enough and the blue map gives way to satellite imagery. You can see where the ground sits in the neighbourhood.
+Now open [OAKA](https://iraklis-on-tour.web-afresh.workers.dev/?lang=en&venue=oaka). You’ll find Panathinaikos again, alongside AEK and Olympiacos. That’s my favourite part of browsing by ground. You go looking for one game and end up remembering another.
 
-## Find a game you remember
+## Reading the globe
 
-Maybe you remember the city and the team, but the year is a blur. Open [History](https://iraklis-on-tour.web-afresh.workers.dev/?lang=en&panel=history) and type what you remember in Greek or English. Each match card brings the date, score, competition and venue together.
+- **Numbered circles** count the venues grouped together. Hover over one on a computer for a preview, or select it to zoom in. If several venues are too close to separate, you can choose from a list.
+- **Individual markers** open a stadium or arena. Zoom closer and the blue map gives way to satellite imagery of the neighbourhood.
+- **On a phone**, drag the panel handle up to read more or down to see more of the map.
+- **The Iraklis On Tour logo** takes you back to the opening view and keeps your filters.
 
-- **Narrow it down.** Combine sport, season, competition, country, opponent and stadium filters. The map and statistics follow your selection.
-- **Look back at today’s date.** [On This Day](https://iraklis-on-tour.web-afresh.workers.dev/?lang=en&panel=history&otd=1) brings together games played on this date in earlier years across all three sports.
-- **Send it to a friend.** Copy the address with a venue, profile or filtered view open. They can pick up where you left off.
+## Find a match and share it
+
+In [History](https://iraklis-on-tour.web-afresh.workers.dev/?lang=en&panel=history), try [Panathinaikos Nikolaidis](https://iraklis-on-tour.web-afresh.workers.dev/?lang=en&panel=history&q=Panathinaikos+Nikolaidis&sports=Football) or type **Παναθηναϊκός Νικολαΐδης**. Both searches work in either language. You can also search by city, season, competition or date. Select the opponent’s name on a match card to open their profile for that sport.
+
+History search narrows the list. To change the map and statistics too, open [Filters](https://iraklis-on-tour.web-afresh.workers.dev/?lang=en&panel=filters) and combine sports, seasons, competitions, countries, opponents and grounds. **Reset filters** clears those selections. If you also typed a search, clear the search box separately.
+
+[On This Day](https://iraklis-on-tour.web-afresh.workers.dev/?lang=en&panel=history&otd=1) uses Athens time to find games played on this date in previous years. When there’s a game with a known venue, **Show on map** takes you there.
+
+To share a search, a filtered view or a profile, just copy the address from your browser.
 
 ## Where did each team travel?
 
-[Italy](https://iraklis-on-tour.web-afresh.workers.dev/?lang=en&country=Italy) is a good place to start. Iraklis have played there in all three sports. The country profile breaks down the results by sport and lets you explore the cities, venues and opponents behind them.
+Open [Italy’s country profile](https://iraklis-on-tour.web-afresh.workers.dev/?lang=en&country=Italy) to see trips from all three sports in one place. Expand **Cities** and pick one to find its venues on the globe. You can also browse the opponents and match results there.
 
-In [Statistics](https://iraklis-on-tour.web-afresh.workers.dev/?lang=en&panel=statistics), you can see which grounds Iraklis visited most, who they faced most often, which seasons were busiest and how far from Thessaloniki they played. Switch between sports to see how the picture changes.
+[Statistics](https://iraklis-on-tour.web-afresh.workers.dev/?lang=en&panel=statistics) shows the busiest seasons, most frequent opponents, most visited grounds and furthest destinations. The sport buttons here change just the figures in this panel. **About these figures** explains how the site counts matches and verified results.
 
-## How I keep the archive
+## Keeping the archive accurate
 
-Finding a score is often easier than finding the ground. Clubs move, teams share arenas and cup ties sometimes take place at neutral venues. I keep a separate record for each physical venue, even when it’s had several names.
+Finding a score is often easier than finding the ground. Teams move, share arenas and play cup ties at neutral venues. I keep one record for each physical venue, even when it’s had several names.
 
-The archive is still growing. A nightly check looks for completed matches and flags conflicting results for review. A verified score can appear in History while the venue is still unknown. For some football and basketball games, I use the opponent’s usual home ground as a starting point and keep track of which locations still need confirmation.
+A verified result can appear in History before it has a marker. For some football and basketball games, I use the opponent’s usual ground as an estimate until I can confirm the venue. Conflicting scores wait for review. There are still gaps, so the figures reflect the games recorded so far.
 
-## Under the hood
+## How I built it
 
-I used **React** and **TypeScript** for the site and **MapLibre GL JS** for the globe. To keep the first view light, the map draws coastlines and borders from vector data and waits until you zoom in to load satellite images.
-
-**GitHub Actions** checks for new results each night. I keep those updates separate from the website releases, so a new match can appear without waiting for me to ship a new version of the app. **Cloudflare Workers** serves the site.
+I used **React**, **TypeScript** and **MapLibre GL JS**. The globe draws coastlines and borders from vector data and loads satellite images only as you zoom in. **GitHub Actions** checks for completed matches each night. I can add results independently of changes to the site, which runs on **Cloudflare Workers**.
 
 ---
 
